@@ -1,0 +1,31 @@
+paper MN9 720575940660219265 [138332] [{'super_class': 'motor', 'cell_class': 'brain_motor_neuron', 'cell_sub_class': 'ingestion_motor_neuron', 'cell_type': 'CB0701', 'hemibrain_type': '', 'side': 'right', 'synonyms': ''}]
+paper MN9 720575940618238523 [34268] [{'super_class': 'motor', 'cell_class': 'brain_motor_neuron', 'cell_sub_class': 'ingestion_motor_neuron', 'cell_type': 'CB0701', 'hemibrain_type': '', 'side': 'left', 'synonyms': ''}]
+Empty DataFrame
+Columns: [cell_type, side, synonyms]
+Index: []
+sugar both 30              active=   105 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=   0/   0 walk=  0.0
+   MN9 [0. 0.]
+sugar both 60              active=   270 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=   0/   0 walk=  1.9
+   MN9 [35.  57.5]
+sugar both 100             active=   398 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=   0/   0 walk=  0.0
+   MN9 [42.5 72.5]
+sugar both 150             active=  9961 still-firing-after=  9314 steerL= 18.1 steerR=  0.0 GF=   0/   0 walk=  1.9
+   MN9 [17.5 40. ]
+sugar both 100 again       active=  9804 still-firing-after=  9321 steerL=  7.5 steerR=  0.0 GF=   0/   0 walk=  1.2
+super_class  cell_class 
+central      Kenyon_Cell    3878
+                            2986
+             ALPN            562
+sensory      olfactory       495
+central      LHLN            455
+             ALLN            376
+descending                   206
+central      DAN             203
+NO SMELL sugar 100         active=   423 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=   0/   0 walk=  0.0
+   MN9 [ 72.5 105. ]
+NO SMELL sugar 100         active=  9811 still-firing-after=  9218 steerL= 11.9 steerR=  0.6 GF=   0/   0 walk=  1.2
+   MN9 [30. 50.]
+NO SMELL sugar 100         active=   412 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=   0/   0 walk=  0.0
+   MN9 [55.  82.5]
+NO SMELL sugar 150         active=  9854 still-firing-after=  9188 steerL= 16.9 steerR=  0.0 GF=   0/   0 walk=  1.6
+   MN9 [25. 35.]

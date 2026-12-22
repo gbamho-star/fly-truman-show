@@ -1,0 +1,11 @@
+P9 both 30                 active=    42 still-firing-after=     0 steerL=  0.5 steerR=  1.8 GF=   0/   0 walk= 12.4
+P9 both 60                 active=    79 still-firing-after=     0 steerL=  3.2 steerR=  8.0 GF=   0/   0 walk= 32.1
+P9 both 100                active=   223 still-firing-after=     0 steerL= 13.2 steerR= 11.0 GF=   0/   0 walk= 55.0
+P9 60 + LC10a left 15      active=   268 still-firing-after=     0 steerL= 11.9 steerR=  2.5 GF=   0/   0 walk= 30.9
+P9 60 + LC10a left 30      active=   272 still-firing-after=     0 steerL= 27.5 steerR=  0.0 GF=   0/   0 walk= 38.4
+P9 60 + LC10a left 60      active=   389 still-firing-after=     0 steerL= 45.0 steerR=  0.0 GF=   0/   0 walk= 36.6
+P9 60 + LPLC2 left 25      active=   301 still-firing-after=     0 steerL=  1.9 steerR=  3.1 GF=  42/  45 walk= 32.2
+P9 60 + LC10a right 15     active=   233 still-firing-after=     0 steerL=  3.8 steerR=  5.6 GF=   0/   0 walk= 32.5
+P9 60 + LC10a right 30     active=   297 still-firing-after=     0 steerL=  0.0 steerR= 19.4 GF=   0/   0 walk= 36.2
+P9 60 + LC10a right 60     active=   353 still-firing-after=     0 steerL=  0.0 steerR=  9.4 GF=   0/   0 walk= 35.9
+P9 60 + LPLC2 right 25     active=   408 still-firing-after=     0 steerL=  1.2 steerR=  1.2 GF=  48/  75 walk= 35.3

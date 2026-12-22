@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Truman Fly Show</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head><body>
+<canvas id="view" aria-label="Live view of Truman's town"></canvas><div id="lens"></div><div id="bubbles"></div>
+<header><span class="live">Live</span><h1>The Truman Fly Show</h1><span id="clock"></span><span id="viewers"></span></header>
+<div id="camname"></div>
+<aside id="brainbox"><h2>Truman's brain <button id="hidebrain" aria-label="Hide or show the brain panel">Hide</button></h2><div id="brainbody"><canvas id="brain"></canvas><p id="fire">Waking up…</p><div id="meters"></div><p id="note"></p></div></aside>
+<div id="bottom"><ol id="log" aria-live="polite"></ol>
+<nav id="desk"><section id="planter"><h2><label for="idea">Plant a thought</label></h2><form id="plant"><input id="idea" maxlength="90" autocomplete="off" placeholder="Hey, maybe I should escape"><button>Plant it</button></form><div id="ideas"></div></section><section><h2>Cameras</h2><div id="cams"></div></section><section><h2>Cue a friend</h2><div id="cues"></div></section><section><h2>Direct the show</h2><div id="acts"></div></section></nav></div>
+<div id="end" hidden><div><h2>He found the door.</h2><p>Truman walked to the edge of the sky and touched it. What do you do?</p><button id="letgo">Let him go</button><button id="pull">Bring him home</button></div></div>
+<script type="module" src="main.js"></script></body></html>

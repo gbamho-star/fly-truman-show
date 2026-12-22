@@ -1,0 +1,10 @@
+LPLC2 left 10              active=   144 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=   2/   0 walk=  0.0
+LPLC2 left 20              active=   186 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=  28/  25 walk=  0.0
+LPLC2 left 30              active=   258 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=  58/  58 walk=  0.0
+LPLC2 left 50              active=   412 still-firing-after=     0 steerL=  0.0 steerR= 13.1 GF= 105/ 102 walk=  1.2
+LC4+LPLC2 left 80          active=   653 still-firing-after=     0 steerL=  0.0 steerR= 16.2 GF= 170/ 145 walk=  0.9
+LPLC2 right 10             active=   175 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=  12/  38 walk=  0.0
+LPLC2 right 20             active=   225 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=  38/  82 walk=  0.0
+LPLC2 right 30             active=   305 still-firing-after=     0 steerL=  0.0 steerR=  0.0 GF=  60/ 100 walk=  0.6
+LPLC2 right 50             active=   404 still-firing-after=     0 steerL=  3.8 steerR=  0.0 GF=  85/ 125 walk=  0.9
+LC4+LPLC2 right 80         active=   659 still-firing-after=     0 steerL= 16.2 steerR=  0.0 GF= 122/ 195 walk=  0.3
